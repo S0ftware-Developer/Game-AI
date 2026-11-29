@@ -1,5 +1,5 @@
 You can download the finished game in the form of a single EXE file from my cloud:
-https://drive.google.com/file/d/1VuEwZcazeeDpnbOVpNSQSQpEYejWFhAv/view?usp=sharing
+https://drive.google.com/file/d/1VuEwZcazeeDpnbOVpNSQSQpEYejWFhAv/view?usp=sharing 
 
 Installation instructions:
 1) download the zip archive
